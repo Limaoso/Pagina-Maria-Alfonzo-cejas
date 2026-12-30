@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+       <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Illich Jaramillo">
+        <meta name="description" content="Pestañas, servicios y calidad garantizada">
+
+       <!--ESTILOS CSS-->
+        <link rel="stylesheet" href="../css/styles.css">
+
+          <!--FAVICON-->
+        <link rel="apple-touch-icon" sizes="180x180" href="../img/favicon_io/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon_io/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="../img/favicon_io/favicon-16x16.png">
+        <link rel="manifest" href="../img/favicon_io/site.webmanifest">
+        <title>Agendamos tu belleza</title>
+
+        <!--FUENTE PARA EL NOMBRE LOGO-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
+
+        <!--FUENTE DE TODA LA PAGINA-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+
+        <!--FUENTE PARA LA PRIMERA FRASE SOBRE LA IMAGEN-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+
+        <!-- ICONOS -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    </head>
+
+    <body>
+      <header>
+
+       <!--LOGO-->
+
+        <p class="agrave-pro-logonombre">Maria Alfonzo <span style="color: black;">Beauty</span></p >
+
+        <!--MENU-->
+        <nav>
+          <ul class="menu">
+            <li><a class="mimenu" href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+
+              <!--link principal-->
+            <li class="dropdown">
+              <a class="mimenu" href="#"><i class="fa-solid fa-wand-magic-sparkles"></i> Servicios</a>
+                        
+              <!--SUBMENU-->
+
+              <ul class="submenu">
+                <li><a class="mimenu" href="pagina1.html">Cejas</a></li>
+                <li><a class="mimenu" href="#">Pestañas</a></li>
+                <li><a class="mimenu" href="#">Labios</a></li>
+              </ul>
+            </li>
+            <li><a class="mimenu activo" href="views/agenda.html"><i class="fa-solid fa-calendar"></i> Agendar cita</a></li>    
+            <li><a class="mimenu" href="https://wa.me/+584242478355" target="_blank"><i class="fa-brands fa-whatsapp"></i> Whatsapp</a></li>                    
+          </ul>
+        </nav>
+
+      </header>  
+      
+      <section class="fondo-seccion">
+
+        <div class="formulario-agenda">
+          <h1>Agenda tu cita</h1>
+          <p>Nos encanta atenderte, gracias por confiar en nosotros.</p>
+          <img class="img" src="../img/cejas_pestanas_labios_banner_1200px.png" alt="colage de fotos" width="1200" height="450">
+        </div> 
+
+
+        <form action="">
+
+          <fieldset>
+          
+            <legend>Datos personales</legend>
+
+            <div class="caja">
+              <label for="nombre">Nombre:</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required>
+            </div>
+
+            <div class="caja">
+              <label for="apellido">Apellido:</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ingrese su apellido " required>
+            </div>
+
+            <div class="caja">
+              <label for="telefono">Teléfono:</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="0412-9000855" pattern="[0-9]{11}" title="Ingrese solo 11 dígitos" required>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Reserva</legend>
+
+            <div class="caja">
+              <label for="fecha">Elige tu fecha</label>
+              <input type="date" id="fecha" name="fecha" required>
+            </div>
+
+            <div class="caja">
+              <label for="hora">Selecciona la hora</label>
+              <input type="time" id="hora" name="hora" required>
+            </div>
+
+            <div class="caja">
+              <label for="mensaje">Algo que necesitemos saber</label>
+              <textarea name="mensaje" id="mensaje" placeholder="(OPCIONAL)" rows="4" cols="30"></textarea>
+            </div>
+
+            <button type="submit">Enviar reserva</button>
+            <button type="reset">Borrar datos</button>
+          </fieldset>
+
+        </form>  
+      </section>
+
+      <section class="resenas">
+        <h2>Reseñas</h2>
+        
+
+
+
+      </section>
+
+
+
+
+
+
+
+
+      <footer>
+        <p>&copy; 2026 MAB. TODOS LOS DERECHOS RESERVADOS </p>
+        <nav>
+          <a class="enlace-footer"  href="https://www.instagram.com/mariaalfonzopmu/" target="_blank">@mariaalfonzopmu</a>
+        </nav>
+      </footer>      
+    </body>   
+</html>   
