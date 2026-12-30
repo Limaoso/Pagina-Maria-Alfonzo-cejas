@@ -598,7 +598,8 @@ footer {
 /* Contenido de antes y despues*/
 
 .contenedor-antesydespues {
-    min-height: 300px;
+    min-height: 950px;
+    height: auto;
     display: flex;
     justify-content:center;
     align-items: center;
@@ -613,9 +614,23 @@ footer {
     font-size: 2.8em;
 }
 
-.antesdespues {
-
+.antesdespues h3 {
+    margin: 20px;
+    text-align: left;
 }
+
+.caja-antesydespues {
+    display: flex;
+    flex-wrap: wrap ;
+    align-items: center;
+    justify-content: center;
+}
+
+.caja-antesydespues img {
+    border-radius: 20px; 
+    margin: 20px;
+}
+
 
 
 
