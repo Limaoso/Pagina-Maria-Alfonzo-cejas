@@ -615,8 +615,9 @@ footer {
 
 .contenedor-antesydespues h2 {
     color: blueviolet;
-    margin: 30px;
+    margin: 25px;
     font-size: 2.8em;
+    line-height: 1.5em;
 }
 
 
