@@ -364,6 +364,10 @@ header{
     min-width: 350px;
 }
 
+.agenda2 li {
+    list-style: none;
+}
+
 .cuenta {
     display: flex;
     flex-direction: column;
@@ -404,6 +408,7 @@ header{
     border-radius: 30px;
     line-height: 1.5em;
 }
+
 
 .icono::before {
     content: "✅";
@@ -614,21 +619,54 @@ footer {
     font-size: 2.8em;
 }
 
-.antesdespues h3 {
-    margin: 20px;
-    text-align: left;
-}
 
 .caja-antesydespues {
     display: flex;
     flex-wrap: wrap ;
-    align-items: center;
     justify-content: center;
+    margin-bottom: 40px;
+
+}
+
+.descrip {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #333232;
+    border-radius: 40px;
+    padding: 10px;
+}
+
+.descrip h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
 }
 
 .caja-antesydespues img {
     border-radius: 20px; 
-    margin: 20px;
+    margin: 15px;
+
+}
+
+/*Agregando etiqueta de antes y despues + descipcion de cada servicio*/
+
+.etiqueta {
+    position: relative;
+}
+
+.etiqueta span {
+    position: absolute;
+    left: 35px;
+    bottom: 50px;
+    font-size: 1.5em;
+    background-color: blueviolet;
+    border-radius: 10px;
+    padding: 8px;
+}
+
+.etiqueta:nth-last-child(2) span {
+    background-color: #1C1B1B;
 }
 
 
