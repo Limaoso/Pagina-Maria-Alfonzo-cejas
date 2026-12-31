@@ -617,7 +617,8 @@ footer {
     color: blueviolet;
     margin: 25px;
     font-size: 2.8em;
-    line-height: 2.1em;
+    line-height: 1.2em;
+    text-align: center;
 }
 
 
